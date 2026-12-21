@@ -22,4 +22,6 @@ In the desktop app, where `/plugin` does not run: click + next to the prompt box
 
 ## Limits
 
-Reads the newest 4096 messages of a session. Tool results, system notices and task notifications are not listed.
+Reads prompts from the session's transcript file, so prompts from before a compaction are listed too. Tool results, system notices and task notifications are not listed.
+
+In the Claude desktop app a click copies the prompt instead of jumping to it: the app does not let mods scroll its transcript. In a terminal session the click scrolls to the message.
