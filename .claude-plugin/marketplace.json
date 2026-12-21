@@ -1,0 +1,5 @@
+{
+  "name": "prompt-outline",
+  "owner": { "name": "FotisPR" },
+  "plugins": [{ "name": "prompt-outline", "source": "./" }]
+}

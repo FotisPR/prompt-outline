@@ -1,0 +1,1 @@
+{ "name": "prompt-outline", "version": "0.1.0", "description": "Side pane listing every prompt of this session; click one to scroll to it", "types": "./types/index.d.ts", "license": "MIT" }
